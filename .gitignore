@@ -5,4 +5,4 @@
 serviceAccountKey.json
 
 # Environment variables
-.env
+.envconfig/db.js
